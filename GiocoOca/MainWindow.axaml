@@ -1,0 +1,51 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="GiocoOca.MainWindow"
+        Title="GiocoOca">
+    <Grid Margin="10">
+    <Grid.RowDefinitions>
+        <RowDefinition Height="*"/>
+        <RowDefinition Height="Auto"/>
+        <RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+
+    
+    <Grid x:Name="GrigliaTabellone" Grid.Row="0" RowSpacing="2" ColumnSpacing="2">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+    </Grid>
+
+
+    <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="10" Margin="0,8,0,8">
+        <Button x:Name="BtnLancia" Content="LANCIA" Width="100" Click="OnLancia"/>
+        <TextBlock x:Name="TxtTurno" Text="Turno: giocatore 1" VerticalAlignment="Center"/>
+        <TextBlock x:Name="TxtDadi" VerticalAlignment="Center"/>
+    </StackPanel>
+
+   
+    <ScrollViewer Grid.Row="2" Height="120" VerticalScrollBarVisibility="Auto">
+        <TextBlock x:Name="TxtLog" TextWrapping="Wrap"/>
+    </ScrollViewer>
+</Grid>
+</Window>
